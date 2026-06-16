@@ -30,7 +30,7 @@ body {
   color: var(--ink);
   background: var(--paper);
 }
-/* button input */
+/* button block */
 button,
 input,
 select,
@@ -96,7 +96,7 @@ button {
 }
 
 .font-btn.active {
-  background: var(--blue-700);
+  background: var(--blue-750);
 }
 
 .brand-bar {
@@ -115,7 +115,7 @@ button {
   color: var(--ink);
   text-decoration: none;
 }
-
+/* Logo set */
 .brand-emblem {
   width: 58px;
   height: 58px;
@@ -207,7 +207,7 @@ button {
   background: var(--paper);
   transform: translate(-50%, 55%) rotate(45deg);
 }
-
+/* หน้าเมนูจััดการตาราง */
 .mega-menu {
   background: var(--paper);
   border-bottom: 1px solid var(--line);
@@ -283,10 +283,10 @@ button {
   text-transform: uppercase;
   letter-spacing: 0;
 }
-
+/* แก้ภาพ */
 .slide-content h1,
 .slide-content h2 {
-  max-width: 860px;
+  max-width: 7500px;
   margin: 0;
   font-size: clamp(2.5rem, 7vw, 5.8rem);
   line-height: 1.03;
@@ -344,7 +344,7 @@ button {
   align-items: center;
   transform: translateX(-50%);
 }
-
+/* ช่องค้นหา */
 .search-box {
   display: grid;
   grid-template-columns: auto minmax(120px, 1fr) auto;
@@ -378,6 +378,9 @@ button {
   font-weight: 900;
   padding: 0 16px;
 }
+/* ปิด */
+
+/* ช่อฃคุมในการเลื่อนภาพ */
 
 .slide-controls {
   display: flex;
@@ -397,6 +400,7 @@ button {
   background: var(--gold);
 }
 
+/* ปุ่่มลัด */
 .quick-strip {
   background: var(--white);
   border-bottom: 1px solid var(--line);
@@ -454,7 +458,7 @@ button {
   color: var(--muted);
   font-weight: 800;
 }
-
+/* ส่วนขยายเนื้อหา */
 .section {
   padding: 78px 0;
 }
@@ -482,12 +486,13 @@ button {
   font-weight: 900;
   line-height: 1.15;
 }
-
+/* Bg กึ่ง Logo set 2 */
 .portal-section,
 .contact-band {
   background: var(--white);
 }
 
+/* บรกิาร user */
 .service-console {
   display: grid;
   grid-template-columns: 260px 1fr;
@@ -544,10 +549,10 @@ button {
   min-height: 260px;
   padding: 24px;
   background:
-    linear-gradient(180deg, rgba(21, 151, 211, 0.08), transparent 48%),
+    linear-gradient(180deg, rgba(21, 151, 211, 0.08), transparent 50%), 
     var(--white);
 }
-
+/* แก้การขยายกรอบ */
 .service-panel span {
   display: inline-flex;
   min-height: 34px;
@@ -571,17 +576,18 @@ button {
   color: var(--muted);
   line-height: 1.75;
 }
-
+/* ส่วนขยายหน้าใหม่ */
 .news-section {
   background: var(--paper);
 }
 
+/* ค่อยเพิ่ม Box 3d linua*/
 .news-layout,
 .dashboard-layout,
 .security-grid,
 .contact-grid {
   display: grid;
-  grid-template-columns: minmax(0, 0.95fr) minmax(320px, 1.05fr);
+  grid-template-columns: minmax(0, 1.2.0.5fr) minmax(450px, 1.05fr);
   gap: 42px;
   align-items: center;
 }
@@ -643,26 +649,26 @@ button {
   color: var(--blue-800);
   font-weight: 900;
 }
-
+/* หน้าจัดการโดยรวม */
 .dashboard-band {
   color: var(--white);
   background:
-    linear-gradient(135deg, rgba(6, 52, 95, 0.97), rgba(7, 104, 183, 0.9)),
+    linear-gradient(135deg, rgba(6, 52, 95, 0.95), rgba(7, 104, 183, 0.75)),
     var(--blue-900);
 }
 
 .dashboard-band .section-title p,
 .dashboard-band .muted {
-  color: rgba(255, 255, 255, 0.78);
+  color: rgba(255, 255, 255, 0.74);
 }
-
+/* ช่องรอการ Setup module ส่วนขยาย */
 .module-list {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-  margin-top: 22px;
+  margin-top: 24px;
 }
-
+/* แก้ margintop 22 */
 .module-list span {
   padding: 8px 12px;
   border-radius: 8px;
@@ -679,7 +685,7 @@ button {
   background: rgba(255, 255, 255, 0.12);
   box-shadow: var(--shadow);
 }
-
+/* หน้าส่วนหัวพรีวิว */
 .preview-top {
   display: flex;
   justify-content: space-between;
@@ -767,9 +773,9 @@ button {
 .backend-grid span {
   margin-top: 8px;
   color: var(--muted);
-  line-height: 1.65;
+  line-height: 1.75;
 }
-
+/* แก้ height 1.5 */
 .security-band {
   color: var(--white);
   background:
@@ -806,7 +812,7 @@ button {
   margin-top: 5px;
   color: rgba(255, 255, 255, 0.78);
 }
-
+/*  */
 .contact-form {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -894,7 +900,7 @@ button {
   color: var(--ink);
   font-weight: 900;
 }
-
+/* หน้า login ทำำเป้น Describe ในอนาคตกำหนดและค่อยซ้อนของ Backend */
 .social-login {
   width: 100%;
   min-height: 46px;
@@ -953,7 +959,7 @@ button {
   bottom: 22px;
   z-index: 80;
 }
-
+/* กราฟฟิคของ Chat bot */
 .chat-fab {
   width: 70px;
   height: 70px;
@@ -1089,7 +1095,7 @@ button {
 
 .chat-suggestions button {
   flex: 0 0 auto;
-  padding: 7px 10px;
+  padding: 10px 10px;
   border: 1px solid var(--line);
   border-radius: 8px;
   background: var(--white);
@@ -1138,8 +1144,10 @@ button {
   }
 
   .primary-nav.open {
-    display: block;
+    display: True;
   }
+   /* display: block;
+  } */
 
   .nav-track {
     flex-direction: column;
@@ -1156,7 +1164,7 @@ button {
   .backend-grid {
     grid-template-columns: repeat(2, 1fr);
   }
-
+/* หน้าเซอร์วิสขอฃระบบและการจัดการของลูกค้า */
   .service-console,
   .news-layout,
   .dashboard-layout,

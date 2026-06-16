@@ -125,7 +125,7 @@ document.querySelectorAll("[data-open-login]").forEach((button) => {
 document.querySelectorAll("[data-close-login]").forEach((button) => {
   button.addEventListener("click", closeLogin);
 });
-
+// ส่่วนจัดการน้า event และระบบจัดการทำการเชื่อม Event ตามเทศกาล //
 loginModal.addEventListener("click", (event) => {
   if (event.target === loginModal) closeLogin();
 });

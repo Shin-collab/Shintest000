@@ -1,0 +1,5 @@
+# ไฟล์เหล่านี้จะไม่ถูกดึงขึ้น GitHub
+load-test.js
+spike-test.js
+stress-test.js
+Dockerfile
