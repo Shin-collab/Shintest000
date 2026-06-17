@@ -2,7 +2,10 @@
 <html lang="th">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta 
+      name="viewport" 
+      content="width=device-width, initial-scale=1.0" 
+    />
     <meta
       name="description"
       content="ต้นแบบ Frontend เว็บไซต์สำนักงานเขตราษฎร์บูรณะ สำหรับบริการประชาชน ระบบเจ้าหน้าที่ และ AI Chatbot"
@@ -24,14 +27,16 @@
           <div class="container-wide utility-inner">
             <div class="utility-left">
               <span>ศูนย์บริการประชาชนเขตราษฎร์บูรณะ</span>
-              <span>เปิดทำการ จ.-ศ. 08.00-16.00 น.</span>
+              <span>เปิดทำการ จันทร์. - ศุกร์. 08.00-16.00 น.</span>
             </div>
             <div class="utility-actions">
               <button data-open-login>Register</button>
               <button data-open-login>Sign in</button>
-              <button class="font-btn">A</button>
+              <button class="font-btn">A-</button>
               <button class="font-btn active">A</button>
+              <button class="font-btn">A+</button>
               <button class="lang-btn">TH</button>
+              <button class="lang-btn">EN</button>
             </div>
           </div>
         </div>
@@ -42,15 +47,18 @@
               <span class="brand-emblem">รบ</span>
               <span>
                 <strong>สำนักงานเขตราษฎร์บูรณะ</strong>
-                <small>Rat Burana District Office</small>
+                <small>RatBurana District Office</small>
               </span>
             </a>
+            <!-- Mobie nenu -->
             <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="เปิดเมนู">
-              <span></span><span></span><span></span>
+              <span></span>
+              <span></span>
+              <span></span>
             </button>
           </div>
         </div>
-
+<!-- =:;by menu -->
         <nav class="primary-nav" id="navLinks" aria-label="เมนูหลัก">
           <div class="container-wide nav-track">
             <a href="#home" class="nav-item active">หน้าแรก</a>
@@ -62,9 +70,36 @@
             <a href="#about" class="nav-item">เกี่ยวกับสำนักงานเขต</a>
             <a href="#transparency" class="nav-item">ความโปร่งใส</a>
             <a href="#dashboard" class="nav-item">Dashboard</a>
+            <a href="#Review" class="nav-item">ร้องเรียนและรีวิว</a>
           </div>
         </nav>
-<!-- text,cyber ทำตรงนีดึง Api จากราชการกรุงเทพ -->
+        <!-- ต้องการApi Ollama   -->
+         <!-- <div class="mega-menu" id="megaMenu">
+          <div class="container-wide mega-grid">
+            <a href="#services-detail.html">ฝ่ายปกครอง</a>
+            <a href="#services-detail.html">ฝ่ายทะเบียน</a>
+            <a href="#services-detail.html">ฝ่ายโยธา</a>
+            <a href="#services-detail.html">ฝ่ายสิ่งแวดล้อมและสุขาภิบาล</a>
+            <a href="#services-detail.html">ฝ่ายรายได้</a>
+            <a href="#services-detail.html">ฝ่ายรักษาความสะอาดและสวนสาธารณะ</a>
+            <a href="#services-detail.html">ฝ่ายการศึกษา</a>
+            <a href="#services-detail.html">ฝ่ายการคลัง</a>
+            <a href="#services-detail.html">ฝ่ายเทศกิจ</a>
+            <a href="#services-detail.html">ฝ่ายพัฒนาชุมชนและสวัสดิการสังคม</a>
+            <a href="#services-detail.html">E-Service จองคิวออนไลน์</a>
+            <a href="#services-detail.html">รายการตรวจ Checklist เอกสาร</a>
+            <a href="#services-detail.html">ระบบติดตามคำขอ (e-Tracking)</a>
+            <a href="#downloads-("dowload--:,==(IP),10.124.2.1")">ดาวน์โหลดแบบฟอร์มเอกสารราชการ</a>
+            <a href="#downloads("dowload--:,==(IP),10.124.2.1")">แบบฟอร์มฝ่ายรายได้และภาษี</a>
+            <a href="#downloads("dowload--:,==(IP),10.124.2.1")">แบบฟอร์มฝ่ายโยธาและการขออนุญาต</a>
+            <a href="#transparency.html">ประกาศเจตนารมณ์ No Gift Policy</a>
+            <a href="#transparency.html">รายงานผลการปฏิบัติงาน ITA</a>
+            <a href="#transparency.html">ช่องทางร้องเรียนการทุจริตประพฤติมิชอบ</a>
+            <a href="#dashboard("Main=:;by(=:;MaINS=--=:;bymenu)")">รายงานตัวชี้วัด 5.2 (สถิติการให้บริการ)</a>
+            <a href="#backend=DNS..;("172.16.186.3"Ip address6({mIILDe...2001:44c8:4768:2a56:18e0:6896:f745:605}))">API และ Backend Slots (สำหรับเจ้าหน้าที่)</a>
+          </div>
+        </div> -->
+      </header>
         <div class="mega-menu" id="megaMenu">
           <div class="container-wide mega-grid">
             <a href="#services">ฝ่ายปกครอง</a>
@@ -75,19 +110,24 @@
             <a href="#services">ฝ่ายรักษาความสะอาดและสวนสาธารณะ</a>
             <a href="#services">ฝ่ายการศึกษา</a>
             <a href="#services">ฝ่ายการคลัง</a>
-            <a href="#services">E-Service</a>
-            <a href="#services">รายการตรวจ Checklist</a>
-            <a href="#services">ระบบติดตามคำขอ</a>
-            <a href="#downloads">ดาวน์โหลดเอกสารราชการ</a>
-            <a href="#transparency">No Gift Policy</a>
-            <a href="#transparency">ช่องทางร้องเรียนทุจริต</a>
-            <a href="#dashboard">รายงานตัวชี้วัด 5.2</a>
-            <a href="#backend">API และ Backend Slots</a>
+            <a href="#services">ฝ่ายเทศกิจ</a>
+            <a href="#services">ฝ่ายพัฒนาชุมชนและสวัสดิการสังคม</a>
+            <a href="#services">E-Service จองคิวออนไลน์</a>
+            <a href="#services">รายการตรวจ Checklist เอกสาร</a>
+            <a href="#services">ระบบติดตามคำขอ (e-Tracking)</a>
+            <a href="#downloads">ดาวน์โหลดแบบฟอร์มเอกสารราชการ</a>
+            <a href="#downloads">แบบฟอร์มฝ่ายรายได้และภาษี</a>
+            <a href="#downloads">แบบฟอร์มฝ่ายโยธาและการขออนุญาต</a>
+            <a href="#transparency">ประกาศเจตนารมณ์ No Gift Policy</a>
+            <a href="#transparency">รายงานผลการปฏิบัติงาน ITA</a>
+            <a href="#transparency">ช่องทางร้องเรียนการทุจริตประพฤติมิชอบ</a>
+            <a href="#dashboard">รายงานตัวชี้วัด 5.2 (สถิติการให้บริการ)</a>
+            <a href="#backend">API และ Backend Slots (สำหรับเจ้าหน้าที่)</a>
           </div>
         </div>
       </header>
 
-      <main>
+      <=:;by>
         <section class="hero" id="home">
           <div class="hero-slider" aria-label="ข่าวประชาสัมพันธ์สำคัญ">
             <article class="slide active" data-slide style="--slide-image: url('./slide-portal.png')">
@@ -95,191 +135,269 @@
               <div class="container-wide slide-content">
                 <p class="eyebrow">Digital Government Portal</p>
                 <h1>สำนักงานเขตราษฎร์บูรณะ</h1>
-                <p>บริการภาครัฐยุคใหม่ รวบรวมข้อมูล ,ข่าวสาร, ระบบยื่นคำร้อง, และผู้ช่วย AI ในประสบการณ์เดียว</p>
-                <!-- text speak chatbot -->
+                <p>บริการภาครัฐยุคใหม่ รวบรวมข้อมูล, ข่าวสาร, ระบบยื่นคำร้อง, และผู้ช่วย AI ในประสบการณ์เดียว เพื่อความสะดวก รวดเร็ว โปร่งใส และตรวจสอบได้ตลอด 24 ชั่วโมง</p>
                 <div class="hero-actions">
-                  <a class="btn-primary" href="#services">เข้าสู่บริการประชาชน</a>
+                  <a class="btn-primary" href="#services">เข้าสู่ระบบบริการประชาชน</a>
+                  <!-- <a class="btn-primary" href="#services">เข้าสู่ระบบบริการประชาชน</a> -->
                   <button class="btn-secondary" data-open-chat>ถามผู้ช่วย AI</button>
                 </div>
               </div>
             </article>
+  
             <article class="slide" data-slide style="--slide-image: url('./slide-news.png')">
               <div class="slide-overlay"></div>
               <div class="container-wide slide-content">
                 <p class="eyebrow">Integrity & Public Trust</p>
                 <h2>No Gift Policy และ ITA</h2>
-                <p>พื้นที่เผยแพร่ข้อมูลความโปร่งใส ประกาศราชการ รายงานผล และสื่อประชาสัมพันธ์ของสำนักงานเขตราษฏร์บูรณะ</p>
+                <p>พื้นที่เผยแพร่ข้อมูลความโปร่งใส ประกาศราชการ รายงานผลการดำเนินงาน นโยบายไม่รับของขวัญ และสื่อประชาสัมพันธ์ของสำนักงานเขตราษฏร์บูรณะ</p>
                 <div class="hero-actions">
                   <a class="btn-primary" href="#transparency">ดูศูนย์ความโปร่งใส</a>
-                  <a class="btn-secondary" href="#news">ดูข่าวทั้งหมด</a>
+                  <a class="btn-secondary" href="#news">ดูข่าวสารทั้งหมด</a>
                 </div>
               </div>
             </article>
+
             <article class="slide" data-slide style="--slide-image: url('./slide-culture.png')">
               <div class="slide-overlay"></div>
               <div class="container-wide slide-content">
                 <p class="eyebrow">Bangkok Local Identity</p>
                 <h2>บริการใกล้บ้าน เชื่อมถึงทุกชุมชน</h2>
-                <p>ออกแบบให้รองรับข่าวชุมชน แผนพัฒนาเขต ข้อมูลพื้นที่ และระบบงานภายในของเจ้าหน้าที่</p>
+                <p>ออกแบบให้รองรับข่าวสารชุมชน แผนพัฒนาเขตราษฎร์บูรณะ ข้อมูลพื้นที่เชิงลึก และระบบงานภายในของเจ้าหน้าที่เพื่อการบูรณาการที่ไร้รอยต่อ</p>
                 <div class="hero-actions">
                   <a class="btn-primary" href="#about">เกี่ยวกับสำนักงานเขต</a>
-                  <a class="btn-secondary" href="#backend">ดูโครงสร้างระบบ</a>
+                  <a class="btn-secondary" href="#backend">ดูโครงสร้างระบบเชื่อมต่อ</a>
                 </div>
               </div>
             </article>
           </div>
+
           <div class="hero-dock container-wide">
             <div class="search-box">
-              <span>ค้นหาบริการ</span><a href=""></a>
-              <!-- แก้ไขการเชื่อม link -->
-              <input type="search" placeholder="ทะเบียนบ้าน, ร้องเรียน, ภาษีที่ดิน..." />
+              <span>ค้นหาบริการ</span>
+              <a href=""></a>
+              <input type="search" placeholder="ค้นหาบริการที่ต้องการ เช่น ทะเบียนบ้าน, ร้องเรียน, ภาษีที่ดิน, คัดสำเนา..." />
               <button>ค้นหา</button>
             </div>
             <div class="slide-controls" aria-label="ควบคุมสไลด์">
-              <button class="slide-dot active" data-slide-to="0" aria-label="สไลด์ 1"></button><a href=""></a>
-              <button class="slide-dot" data-slide-to="1" aria-label="สไลด์ 2"></button><a href=""></a>
-              <button class="slide-dot" data-slide-to="2" aria-label="สไลด์ 3"></button><a href=""></a>
+              <button class="slide-dot active" data-slide-to="0" aria-label="สไลด์ 1"></button>
+              <a href=""></a>
+              <button class="slide-dot" data-slide-to="1" aria-label="สไลด์ 2"></button>
+              <a href=""></a>
+              <button class="slide-dot" data-slide-to="2" aria-label="สไลด์ 3"></button>
+              <a href=""></a>
             </div>
           </div>
         </section>
-
+<!-- Called quick ("[บริการด่วน]") -->
         <section class="quick-strip" aria-label="บริการด่วน">
           <div class="container-wide quick-grid">
             <button data-chat-prompt="ขอจองคิวงานทะเบียน">
               <span>01</span>
               <strong>จองคิวงานลงทะเบียน</strong>
-              <small>Citizen queue</small>
+              <small>Citizen queue registration</small>
             </button>
             <button data-chat-prompt="ติดตามเรื่องร้องเรียน">
               <span>02</span>
               <strong>ติดตามคำร้อง</strong>
-              <small>Tracking system</small>
+              <small>Tracking request system</small>
             </button>
             <button data-chat-prompt="ขอข้อมูลภาษีที่ดิน">
               <span>03</span>
               <strong>ภาษีและรายได้</strong>
-              <small>Tax service</small>
+              <small>Tax and revenue service</small>
+            </button>
+            <button data-chat-prompt="ขอรับบริการเก็บขนมูลฝอย">
+              <span>04</span>
+              <strong>บริการสุขาภิบาล</strong>
+              <small>Waste management</small>
             </button>
             <button data-chat-prompt="แจ้งเรื่องร้องเรียนทุจริต">
-              <span>04</span>
+              <span>05</span>
               <strong>ร้องเรียนโปร่งใส</strong>
-              <small>Integrity center</small>
+              <small>Integrity & Ethics center</small>
             </button>
           </div>
         </section>
-<!-- แก้ Sector เปลียนไปเป็น ดึง Api แทน -->
+
         <section class="section portal-section" id="services">
           <div class="container-wide">
             <div class="section-title">
               <p>Citizen Service Console</p>
-              <h2>ระบบบริการประชาชนที่ดูเป็นราชการ แต่ใช้งานง่าย</h2>
+              <h2>ระบบบริการประชาชนของราชการ ใช้งานง่าย</h2>
             </div>
             <div class="service-console">
               <aside class="service-sidebar">
                 <button class="active" data-service-tab="citizen">ประชาชนทั่วไป</button>
-                <button data-service-tab="officer">เจ้าหน้าที่</button>
-                <button data-service-tab="business">ผู้ประกอบการ</button>
-                <button data-service-tab="transparency">ข้อมูลสาธารณะ</button>
+                <button data-service-tab="officer">เจ้าหน้าที่ กทม.</button>
+                <button data-service-tab="business">ผู้ประกอบการ/นิติบุคคล</button>
+                <button data-service-tab="transparency">ข้อมูลสาธารณะ (Open Data)</button>
               </aside>
+
               <div class="service-content">
                 <div class="service-panel active" data-service-panel="citizen">
                   <article>
-                    <span>ทะเบียน</span>
-                    <h3>ขอเอกสารและจองคิว</h3>
-                    <p>จองคิว ตรวจเอกสารเบื้องต้น และรับแจ้งเตือนสถานะ</p>
+                    <span>ทะเบียนราษฎร</span>
+                    <h3>ขอเอกสารและจองคิวงานทะเบียน</h3>
+                    <p>จองคิวออนไลน์ ทำบัตรประจำตัวประชาชน ย้ายทะเบียนบ้าน แจ้งเกิด แจ้งตาย และรับแจ้งเตือนสถานะคิวล่วงหน้า</p>
                   </article>
                   <article>
-                    <span>ร้องเรียน</span>
-                    <h3>แจ้งเรื่องและติดตามผล</h3>
-                    <p>รับเลขคำร้อง แสดง SLA และประวัติการดำเนินงาน</p>
+                    <span>ร้องเรียน (Traffy Fondue)</span>
+                    <h3>แจ้งเรื่องปัญหาเมืองและติดตามผล</h3>
+                    <p>รับเลขคำร้อง แสดง SLA ระยะเวลาการดำเนินการ และประวัติการดำเนินงานแก้ไขปัญหาของเจ้าหน้าที่เขต</p>
                   </article>
                   <article>
-                    <span>AI</span>
-                    <h3>ถามข้อมูลบริการ</h3>
-                    <p>เชื่อมฐานความรู้หรือ OpenAI API ได้ในอนาคต</p>
+                    <span>สวัสดิการสังคม</span>
+                    <h3>ลงทะเบียนรับเบี้ยยังชีพ</h3>
+                    <p>บริการยื่นคำขอลงทะเบียนรับเงินเบี้ยยังชีพผู้สูงอายุ เบี้ยความพิการ และเงินอุดหนุนเพื่อการเลี้ยงดูเด็กแรกเกิด</p>
+                  </article>
+                  <article>
+                    <span>การศึกษา</span>
+                    <h3>ตรวจสอบสิทธิและข้อมูลโรงเรียน</h3>
+                    <p>ตรวจสอบเกณฑ์การรับสมัครนักเรียนในสังกัดกรุงเทพมหานคร และข้อมูลทุนการศึกษาสำหรับเด็กในพื้นที่เขต</p>
+                  </article>
+                  <article>
+                    <span>ฝ่ายปกครอง</span>
+                    <h3>การรับรองเอกสารและนิติกรรม</h3>
+                    <p>ยื่นเอกสารเพื่อขอรับรองลายมือชื่อ ขอหนังสือรับรองการเกิด และการจดทะเบียนรับรองบุตร</p>
+                  </article>
+                  <article>
+                    <span>AI Assistant</span>
+                    <h3>ถาม-ตอบ ข้อมูลบริการอัตโนมัติ</h3>
+                    <!-- <p>เชื่อม OpenAI API ห้คำแนะนำเอกสารที่ต้องใช้ในแต่ละบริการตลอด 24 ชั่วโมง</p> -->
+                    <p>เชื่อมฐานความรู้หรือ OpenAI API เพื่อให้คำแนะนำเอกสารที่ต้องใช้ในแต่ละบริการตลอด 24 ชั่วโมง</p>
                   </article>
                 </div>
+<!-- Box manager -->
                 <div class="service-panel" data-service-panel="officer">
                   <article>
-                    <span>Case</span>
-                    <h3>กล่องงานเจ้าหน้าที่</h3>
-                    <p>คิวงาน แยกฝ่าย มอบหมายงาน และบันทึกผล</p>
+                    <span>Case Management</span>
+                    <h3>กล่องงานเจ้าหน้าที่และมอบหมายงาน</h3>
+                    <p>คิวงานจากประชาชน แยกฝ่ายอัตโนมัติ มอบหมายงานให้ผู้รับผิดชอบ และบันทึกผลการปฏิบัติงานรายวัน</p>
                   </article>
                   <article>
-                    <span>Approve</span>
-                    <h3>อนุมัติเอกสาร</h3>
-                    <p>รองรับลำดับอนุมัติ ลายเซ็น และเอกสารแนบ</p>
+                    <!-- สารบัญรวมบุคลากรและการจัดการงบประมาณ -->
+                    <span>E-Document (สารบรรณ)</span>
+                    <h3>รับ-ส่ง และอนุมัติเอกสารอิเล็กทรอนิกส์</h3>
+                    <p>รองรับลำดับการอนุมัติ (Workflow) ลายมือชื่ออิเล็กทรอนิกส์ (e-Signature) และการจัดการเอกสารแนบความปลอดภัยสูง</p>
                   </article>
                   <article>
-                    <span>Audit</span>
-                    <h3>ประวัติการใช้งาน</h3>
-                    <p>เตรียมพื้นที่สำหรับ audit log และ export รายงาน</p>
+                    <span>HR & Leave System</span>
+                    <h3>ระบบจัดการบุคลากรและการลา</h3>
+                    <p>ระบบบันทึกเวลาเข้า-ออกงาน (Time Attendance) การยื่นใบลา และการตรวจสอบสิทธิสวัสดิการของข้าราชการและลูกจ้าง กทม.</p>
+                  </article>
+                  <article>
+                    <span>Budgeting</span>
+                    <h3>ระบบติดตามงบประมาณและการเบิกจ่าย</h3>
+                    <p>ตรวจสอบความคืบหน้าการเบิกจ่ายงบประมาณรายจ่ายประจำปี และการจัดการใบสำคัญรับเงินภายในเขต</p>
+                  </article>
+                  <article>
+                    <span>Audit Log & Compliance</span>
+                    <h3>ประวัติการใช้งานและบันทึกระบบ</h3>
+                    <p>เตรียมพื้นที่สำหรับ Audit Log บันทึกทุกกิจกรรมของผู้ใช้งาน และระบบ Export รายงานเพื่อตรวจสอบความปลอดภัย</p>
                   </article>
                 </div>
+                <!--  -->
                 <div class="service-panel" data-service-panel="business">
                   <article>
-                    <span>Permit</span>
-                    <h3>ใบอนุญาต</h3>
-                    <p>Checklist เอกสาร ระบบติดตาม และแจ้งเตือนวันหมดอายุ</p>
+                    <span>Permit (โยธา)</span>
+                    <h3>ใบอนุญาตก่อสร้างและดัดแปลงอาคาร</h3>
+                    <p>ตรวจสอบ Checklist เอกสาร ยื่นแบบแปลนอิเล็กทรอนิกส์ ระบบติดตามสถานะ และแจ้งเตือนเมื่อเอกสารผ่านการอนุมัติ</p>
                   </article>
                   <article>
-                    <span>Market</span>
-                    <h3>ตลาดและสถานประกอบการ</h3>
-                    <p>ข้อมูลทะเบียนสถานประกอบการและการตรวจพื้นที่</p>
+                    <span>Market & Sanitation</span>
+                    <h3>ใบอนุญาตจัดตั้งตลาดและสุขาภิบาลอาหาร</h3>
+                    <p>ข้อมูลการขอใบอนุญาตจัดตั้งสถานที่จำหน่ายอาหาร สะสมอาหาร และการตรวจพื้นที่โดยเจ้าหน้าที่สิ่งแวดล้อม</p>
                   </article>
                   <article>
-                    <span>Payment</span>
-                    <h3>ชำระค่าธรรมเนียม</h3>
-                    <p>ช่องว่างสำหรับเชื่อม payment gateway ภาครัฐ</p>
+                    <span>Commercial Registration</span>
+                    <h3>จดทะเบียนพาณิชย์และนิติบุคคล</h3>
+                    <p>บริการรับจดทะเบียนพาณิชย์ตั้งใหม่ เปลี่ยนแปลงรายการ และยกเลิกทะเบียนพาณิชย์สำหรับธุรกิจในพื้นที่เขต</p>
+                  </article>
+                  <article>
+                    <span>Tax & Revenue</span>
+                    <h3>ชำระภาษีป้ายและภาษีที่ดิน</h3>
+                    <p>ยื่นแบบแสดงรายการภาษี ประเมินภาษีอัตโนมัติ และช่องว่างสำหรับเชื่อม Payment Gateway ภาครัฐ (e-Payment)</p>
+                  </article>
+                  <article>
+                    <span>Waste Fee</span>
+                    <h3>ชำระค่าธรรมเนียมเก็บขนมูลฝอย</h3>
+                    <p>ชำระค่าธรรมเนียมรายปีสำหรับสถานประกอบการ โรงงาน และธุรกิจที่มีปริมาณขยะเกินมาตรฐานที่กำหนด</p>
                   </article>
                 </div>
+
                 <div class="service-panel" data-service-panel="transparency">
                   <article>
-                    <span>ITA</span>
-                    <h3>ข้อมูลคุณธรรมและความโปร่งใส</h3>
-                    <p>เผยแพร่ No Gift Policy รายงาน และช่องทางร้องเรียน</p>
+                    <span>ITA Score</span>
+                    <h3>ข้อมูลคุณธรรมและความโปร่งใส (ITA)</h3>
+                    <p>เผยแพร่คะแนนประเมินคุณธรรมและความโปร่งใสในการดำเนินงานของหน่วยงานภาครัฐประจำปีของเขตราษฎร์บูรณะ</p>
                   </article>
                   <article>
-                    <span>Open Data</span>
-                    <h3>ข้อมูลสาธารณะ</h3>
-                    <p>รองรับ API open data และไฟล์ดาวน์โหลด</p>
+                    <span>Anti-Corruption</span>
+                    <h3>No Gift Policy และข้อร้องเรียน</h3>
+                    <p>ประกาศนโยบายไม่รับของขวัญและของกำนัลทุกชนิด รายงานผล และช่องทางร้องเรียนการกระทำผิดของเจ้าหน้าที่</p>
                   </article>
                   <article>
-                    <span>Budget</span>
-                    <h3>งบประมาณและจัดซื้อจัดจ้าง</h3>
-                    <p>พื้นที่เชื่อมระบบประกาศจัดซื้อจัดจ้าง</p>
+                    <span>Open Data API</span>
+                    <h3>ชุดข้อมูลเปิดสาธารณะ</h3>
+                    <p>รองรับ API Data Catalog เพื่อให้นักพัฒนาเข้าถึงข้อมูลสถิติประชากร พื้นที่สีเขียว และข้อมูลเปิดอื่นๆ ของเขต</p>
+                  </article>
+                  <article>
+                    <span>E-Bidding & Budget</span>
+                    <h3>ประกาศงบประมาณและจัดซื้อจัดจ้าง</h3>
+                    <p>พื้นที่เชื่อมระบบประกาศจัดซื้อจัดจ้าง สรุปผลการดำเนินการจัดซื้อจัดจ้าง (สขร.1) และแผนการใช้จ่ายงบประมาณ</p>
+                  </article>
+                  <article>
+                    <span>District Plan</span>
+                    <h3>แผนปฏิบัติราชการและแผนพัฒนาเขต</h3>
+                    <p>ดาวน์โหลดเอกสารแผนพัฒนาชุมชน แผนยุทธศาสตร์ของเขตราษฎร์บูรณะ และรายงานผลการดำเนินงานประจำปี</p>
                   </article>
                 </div>
               </div>
             </div>
           </div>
         </section>
-<!-- หน้าเพจตั้งแต่ h1-6 -->
+
         <section class="section news-section" id="news">
           <div class="container-wide news-layout">
             <div>
               <div class="section-title left">
-                <p>News Room</p>
-                <h2>ข่าวสารและประกาศสำคัญ</h2>
+                <p>News Room & Public Relations</p>
+                <h2>ข่าวสาร ประกาศ และประชาสัมพันธ์</h2>
               </div>
               <div class="news-list">
                 <article>
                   <time>16 มิ.ย. 2569</time>
-                  <h3>ประกาศมาตรการ No Gift Policy และแนวทาง ITA</h3>
-                  <p>แสดงข่าวประชาสัมพันธ์พร้อมสถานะเผยแพร่จากระบบ CMS</p>
+                  <h3>ประกาศมาตรการ No Gift Policy และแนวทางปฏิบัติ ITA</h3>
+                  <p>แสดงข่าวประชาสัมพันธ์เกี่ยวกับนโยบายความโปร่งใส พร้อมสถานะเผยแพร่ดึงข้อมูลตรงจากระบบ Backend CMS</p>
                 </article>
                 <article>
                   <time>15 มิ.ย. 2569</time>
-                  <h3>แผนให้บริการประชาชนและช่องทางออนไลน์</h3>
-                  <p>รองรับหมวดข่าว ประกาศ รับสมัครงาน และจัดซื้อจัดจ้าง</p>
+                  <h3>แผนให้บริการประชาชนและช่องทางออนไลน์รูปแบบใหม่</h3>
+                  <p>สำนักงานเขตราษฎร์บูรณะปรับปรุงระบบ E-Service รองรับการยื่นคำร้องออนไลน์ ลดขั้นตอน ลดการเดินทาง</p>
+                </article>
+                <article>
+                  <time>10 มิ.ย. 2569</time>
+                  <h3>ประกาศรับสมัครงานและสอบคัดเลือกลูกจ้างชั่วคราว</h3>
+                  <p>ฝ่ายรักษาความสะอาดและสวนสาธารณะ เปิดรับสมัครบุคคลเพื่อสอบคัดเลือกเป็นลูกจ้างชั่วคราว จำนวน 15 อัตรา</p>
+                </article>
+                <article>
+                  <time>05 มิ.ย. 2569</time>
+                  <h3>สรุปผลการจัดซื้อจัดจ้าง (สขร.1) ประจำเดือน พฤษภาคม 2569</h3>
+                  <p>เผยแพร่ข้อมูลความโปร่งใสการประมูลราคา การสอบราคา และผู้ชนะการเสนอราคาประจำเดือนที่ผ่านมา</p>
+                </article>
+                <article>
+                  <time>01 มิ.ย. 2569</time>
+                  <h3>แจ้งเตือนการชำระภาษีที่ดินและสิ่งปลูกสร้าง ประจำปี 2569</h3>
+                  <p>ขอเชิญชวนผู้ประกอบการและประชาชนในพื้นที่ตรวจสอบและชำระภาษีภายในเวลาที่กำหนดเพื่อหลีกเลี่ยงค่าปรับ</p>
                 </article>
               </div>
             </div>
             <div class="news-feature">
               <img src="./slide-news.png" alt="ตัวอย่างข่าวประชาสัมพันธ์สำนักงานเขต" />
               <div>
-                <span>Featured Banner</span>
-                <strong>พื้นที่แบนเนอร์จากฝั่ง Backend</strong>
+                <span>Featured Banner / Announcement</span>
+                <strong>พื้นที่แสดงแบนเนอร์ประชาสัมพันธ์จากฝั่ง Backend</strong>
+                <p>ดึงรูปภาพและลิงก์จากฐานข้อมูลเพื่อแสดงกิจกรรมสำคัญ แคมเปญของ กทม. หรือประกาศแจ้งเตือนภัยพิบัติ</p>
               </div>
             </div>
           </div>
@@ -289,57 +407,116 @@
           <div class="container-wide dashboard-layout">
             <div>
               <div class="section-title left">
-                <p>Officer Dashboard</p>
-                <h2>หน้าระบบรองรับเจ้าหน้าที่และผู้บริหาร</h2>
+                <p>Officer & Executive Dashboard</p>
+                <h2>หน้าระบบรองรับเจ้าหน้าที่และผู้บริหารเขต</h2>
               </div>
-             <!--ส่วนนนี้รอ Backend เชื่อม -->
               <p class="muted">
-                ส่วนนี้ตั้งใจเว้นช่องให้ต่อ Backend จริง เช่น auth, API, case management, CMS, report service,
-                audit log, notification, file storage และ AI gateway
+                ส่วนนี้ตั้งใจเว้นช่องให้เชื่อมต่อ Backend จริง รองรับการทำ Auth, API Integration, Case Management System, 
+                ระบบจัดการเนื้อหา (CMS), Report Service, Audit Log Database, Notification System, File Storage Secure Cloud และ AI Gateway Engine
               </p>
               <div class="module-list">
-                <span>Auth Provider</span>
-                <span>REST/GraphQL API</span>
-                <span>CMS Slot</span>
-                <span>Audit Log</span>
-                <span>AI Gateway</span>
+                <span>OAuth 2.0 / SSO Provider</span>
+                <span>RESTful / GraphQL API Gateway</span>
+                <span>CMS Management Slot</span>
+                <span>Security Audit Log</span>
+                <span>OpenAI / RAG Gateway</span>
+                <span>File Encrypted Storage</span>
+                <span>SLA Calculation Engine</span>
+                <span>Citizen Notification Push</span>
               </div>
             </div>
+            
             <div class="dashboard-preview">
               <div class="preview-top">
-                <strong>Live Operation</strong>
-                <span>Backend-ready widgets</span>
+                <strong>Live Operation Status (Real-time)</strong>
+                <span>Backend-ready Data Widgets</span>
               </div>
               <div class="stats-grid">
-                <div><small>คำร้องวันนี้</small><strong>128</strong></div>
-                <div><small>SLA สำเร็จ</small><strong>91%</strong></div>
-                <div><small>รออนุมัติ</small><strong>24</strong></div>
+                <div>
+                  <small>คำร้องรับเข้าวันนี้</small>
+                  <strong>128</strong>
+                </div>
+                <div>
+                  <small>SLA ดำเนินการสำเร็จ</small>
+                  <strong>91%</strong>
+                </div>
+                <div>
+                  <small>เอกสารรออนุมัติ</small>
+                  <strong>24</strong>
+                </div>
+                <div>
+                  <small>คิวงานทะเบียนรอเรียก</small>
+                  <strong>12</strong>
+                </div>
+                <div>
+                  <small>รายได้ภาษี (บาท)</small>
+                  <strong>1.5M</strong>
+                </div>
+                <div>
+                  <small>ผู้ใช้งานระบบตอนนี้</small>
+                  <strong>85</strong>
+                </div>
               </div>
+              
               <div class="work-table">
-                <div><span>ทะเบียน</span><b>82%</b></div>
-                <div><span>โยธา</span><b>64%</b></div>
-                <div><span>ร้องเรียน</span><b>73%</b></div>
-                <div><span>จัดซื้อจัดจ้าง</span><b>58%</b></div>
-                <!--เว้นไว้ต่อเติมข้อมูลเพิ่มในอนาคต  -->
-              </div>
+                <div class="table-header" style="display: flex; justify-content: space-between; border-bottom: 1px solid #ccc; padding-bottom: 5px; margin-bottom: 10px;">
+                  <span><b>ฝ่าย/แผนก</b></span>
+                  <span><b>ประสิทธิภาพ (SLA)</b></span>
+                </div>
+                <div><span>ฝ่ายทะเบียน</span><b>82%</b></div>
+                <div><span>ฝ่ายโยธา</span><b>64%</b></div>
+                <div><span>ศูนย์รับเรื่องร้องเรียน</span><b>73%</b></div>
+                <div><span>ฝ่ายคลังและจัดซื้อจัดจ้าง</span><b>58%</b></div>
+                <div><span>ฝ่ายรายได้</span><b>95%</b></div>
+                <div><span>ฝ่ายสิ่งแวดล้อมฯ</span><b>78%</b></div>
+                <div><span>ฝ่ายรักษาความสะอาดฯ</span><b>88%</b></div>
+                <div><span>ฝ่ายเทศกิจ</span><b>71%</b></div>
+                <div><span>ฝ่ายการศึกษา</span><b>90%</b></div>
+                <div><span>ฝ่ายพัฒนาชุมชนฯ</span><b>85%</b></div>
+                </div>
             </div>
           </div>
         </section>
-<!-- รองรับ bakend id -->
+
         <section class="section backend-section" id="backend">
           <div class="container-wide">
             <div class="section-title">
-              <p>Backend Integration Map</p>
-              <h2>วางโครง Frontend ให้ต่อระบบจริงได้</h2>
+              <p>System Architecture & Backend Integration Map</p>
+              <h2>วางโครงสร้าง Frontend เพื่อเตรียมเชื่อมต่อระบบจริง</h2>
             </div>
             <div class="backend-grid">
-              <article><strong>01 Auth</strong><span>GOOGLE, LINE, Facebook, ThaiD, SSO เจ้าหน้าที่</span></article>
-              <article><strong>02 Citizen API</strong><span>คำร้อง จองคิว เอกสาร การแจ้งเตือน</span></article>
-              <article><strong>03 CMS</strong><span>ข่าว แบนเนอร์ ประกาศ จัดซื้อจัดจ้าง</span></article>
-              <article><strong>04 Secure Storage</strong><span>ไฟล์แนบ เอกสารราชการ และสิทธิ์การเข้าถึง</span></article>
-              <!-- ไฟล์จัดการและเว้นเผื่อใส่รูปภาพ -->
-              <article><strong>05 AI Chatbot</strong><span>ฐานความรู้ RAG, FAQ, handoff หาเจ้าหน้าที่</span></article>
-              <article><strong>06 Monitoring</strong><span>audit log, analytics, error tracking, rate limit</span></article>
+              <article>
+                <strong>01 Identity & Auth</strong>
+                <span>รองรับ Google, LINE, Facebook Login, เชื่อมแอปพลิเคชัน ThaiD และ BMA SSO สำหรับเจ้าหน้าที่กทม.</span>
+              </article>
+              <article>
+                <strong>02 Citizen Service API</strong>
+                <span>เชื่อมต่อระบบจัดการคำร้องออนไลน์, ระบบจองคิว BMAQ, การดึงข้อมูลเอกสารทะเบียน และ Webhook การแจ้งเตือน</span>
+              </article>
+              <article>
+                <strong>03 CMS & Headless Content</strong>
+                <span>รองรับการดึงข้อมูลข่าวสาร แบนเนอร์ ประกาศราชการ และข้อมูลจัดซื้อจัดจ้าง ผ่าน REST API จากฐานข้อมูลกลาง</span>
+              </article>
+              <article>
+                <strong>04 Secure File Storage</strong>
+                <span>ระบบจัดการไฟล์แนบ เอกสารสำคัญทางราชการ รูปภาพร้องเรียน พร้อมระบบการกำหนดสิทธิ์การเข้าถึง (RBAC)</span>
+              </article>
+              <article>
+                <strong>05 AI & Chatbot Engine</strong>
+                <span>เชื่อมต่อฐานความรู้ด้วยเทคโนโลยี RAG (Retrieval-Augmented Generation), ระบบ FAQ อัตโนมัติ และ Live Chat Handoff หาเจ้าหน้าที่</span>
+              </article>
+              <article>
+                <strong>06 Monitoring & Analytics</strong>
+                <span>เชื่อมระบบ Audit Log บันทึกทุกธุรกรรม, เครื่องมือ Analytics สถิติคนเข้าเว็บ, Error Tracking และระบบควบคุม Rate Limit</span>
+              </article>
+              <article>
+                <strong>07 Payment Gateway</strong>
+                <span>ช่องทางเตรียมเชื่อมต่อระบบ e-Payment ของกรมบัญชีกลาง และระบบรับชำระเงินของธนาคารกรุงไทย (Cross-bank Bill Payment)</span>
+              </article>
+              <article>
+                <strong>08 Geographic Information System (GIS)</strong>
+                <span>เชื่อมต่อแผนที่สารสนเทศของกทม. เพื่อระบุพิกัดเรื่องร้องเรียน แผนที่ภาษี และการจัดการพื้นที่สีเขียวในเขตราษฎร์บูรณะ</span>
+              </article>
             </div>
           </div>
         </section>
@@ -347,13 +524,26 @@
         <section class="section security-band" id="transparency">
           <div class="container-wide security-grid">
             <div class="section-title left">
-              <p>Security & Transparency</p>
-              <h2>แน่นขึ้นสำหรับเว็บรัฐบาล</h2>
+              <p>Cyber Security & Transparency Standards</p>
+              <h2>มาตรฐานความปลอดภัยระดับเว็บรัฐบาล</h2>
             </div>
             <div class="security-items">
-              <div><strong>Role-based UX</strong><span>แยกเมนูประชาชน เจ้าหน้าที่ ผู้บริหาร และผู้ดูแลระบบ</span></div>
-              <div><strong>Consent & Privacy</strong><span>เตรียมพื้นที่ PDPA, masking ข้อมูล และ session timeout</span></div>
-              <div><strong>Zero Trust Ready</strong><span>พร้อมต่อ token refresh, CSP, CSRF protection และ audit trail</span></div>
+              <div>
+                <strong>Role-Based Access Control (RBAC) UX</strong>
+                <span>ระบบแยกการแสดงผลเมนูและสิทธิ์การใช้งานสำหรับกลุ่มประชาชน เจ้าหน้าที่ปฏิบัติการ ผู้บริหารระดับสูง และผู้ดูแลระบบอย่างชัดเจน</span>
+              </div>
+              <div>
+                <strong>Consent Management & PDPA Privacy</strong>
+                <span>เตรียมพื้นที่การขอความยินยอมใช้งานข้อมูลส่วนบุคคล (PDPA), การทำ Data Masking ข้อมูลอ่อนไหว และระบบบังคับ Session Timeout เมื่อไม่มีการใช้งาน</span>
+              </div>
+              <div>
+                <strong>Zero Trust Architecture Ready</strong>
+                <span>โครงสร้างพร้อมรองรับการทำ Token Refresh อัตโนมัติ, ระบบป้องกัน CSP (Content Security Policy), CSRF Protection และการตรวจสอบ Audit Trail ทุกคำสั่ง</span>
+              </div>
+              <div>
+                <strong>Data Encryption & Secure Transmission</strong>
+                <span>รองรับการส่งผ่านข้อมูลด้วยโปรโตคอล TLS 1.3 และการเข้ารหัสข้อมูลระดับฐานข้อมูล (Data-at-Rest Encryption) สำหรับข้อมูลเอกสารส่วนบุคคล</span>
+              </div>
             </div>
           </div>
         </section>
@@ -362,32 +552,54 @@
           <div class="container-wide contact-grid">
             <div>
               <div class="section-title left">
-                <p>Contact Center</p>
-                <h2>ติดต่อและส่งเรื่องถึงสำนักงานเขต</h2>
+                <p>Digital Contact Center</p>
+                <h2>ติดต่อและส่งเรื่องถึงสำนักงานเขตราษฎร์บูรณะ</h2>
+              </div>    
+              <p class="muted">
+                แบบฟอร์มนี้เป็น Frontend Placeholder ที่ออกแบบมาเพื่อพร้อมเชื่อมต่อกับ Ticket Management API, ระบบ Notification แจ้งเตือนเข้า LINE เจ้าหน้าที่, และระบบจัดเก็บฐานข้อมูลคำร้อง (Database Storage) อย่างสมบูรณ์
+              </p>
+              <div style="margin-top: 20px; font-size: 0.9em; color: #555;">
+                <p><strong>ที่อยู่:</strong> สำนักงานเขตราษฎร์บูรณะ ถนนราษฎร์บูรณะ แขวงราษฎร์บูรณะ เขตราษฎร์บูรณะ กรุงเทพมหานคร 10140</p>
+                <p><strong>โทรศัพท์:</strong> 0 2428 4883</p>
+                <p><strong>โทรสาร:</strong> 0 2428 4884</p>
+                <p><strong>อีเมล:</strong> ratburana.district@bangkok.go.th</p>
               </div>
-              <p class="muted">ฟอร์มนี้เป็น Frontend placeholder สำหรับเชื่อม ticket API, notification และระบบจัดเก็บเอกสาร</p>
             </div>
             <form class="contact-form">
-              <input type="text" placeholder="ชื่อ-นามสกุล" aria-label="ชื่อ-นามสกุล" />
-              <input type="tel" placeholder="เบอร์โทรศัพท์" aria-label="เบอร์โทรศัพท์" />
-              <select aria-label="ประเภทเรื่อง">
-                <option>เลือกประเภทเรื่อง</option>
-                <option>งานทะเบียน</option>
-                <option>ร้องเรียน</option>
-                <option>ภาษีและรายได้</option>
-                <option>ข้อมูลสาธารณะ</option>
+              <input type="text" placeholder="ชื่อ-นามสกุล (ผู้ติดต่อ)" aria-label="ชื่อ-นามสกุล" required />
+              <input type="tel" placeholder="เบอร์โทรศัพท์ (สำหรับติดต่อกลับ)" aria-label="เบอร์โทรศัพท์" required />
+              <input type="email" placeholder="อีเมล (ถ้ามี)" aria-label="อีเมล" />
+              <select aria-label="ประเภทเรื่อง" required>
+                <option value="">-- กรุณาเลือกประเภทเรื่องที่ต้องการติดต่อ --</option>
+                <option value="1">สอบถามงานทะเบียนและบัตรประชาชน</option>
+                <option value="2">ร้องเรียนปัญหาความเดือดร้อน (โยธา/สิ่งแวดล้อม)</option>
+                <option value="3">สอบถามด้านภาษีและรายได้</option>
+                <option value="4">ขอข้อมูลสาธารณะ/พรบ.ข้อมูลข่าวสาร</option>
+                <option value="5">ร้องเรียนทุจริตประพฤติมิชอบ (ข้อมูลจะถูกปิดเป็นความลับ)</option>
+                <option value="6">ข้อเสนอแนะเพื่อการพัฒนาเขต</option>
+                <option value="7">อื่นๆ</option>
               </select>
-              <textarea placeholder="รายละเอียด" aria-label="รายละเอียด"></textarea>
-              <button type="button" class="btn-primary">ส่งข้อมูล</button>
+              <textarea placeholder="รายละเอียดเรื่องที่ต้องการติดต่อ หรือสถานที่เกิดเหตุ (กรุณาระบุให้ชัดเจน)" aria-label="รายละเอียด" rows="5" required></textarea>
+              <div style="margin-bottom: 15px; display: flex; align-items: center; gap: 10px;">
+                <input type="checkbox" id="pdpa" required style="width: auto;">
+                <label for="pdpa" style="font-size: 0.8em; color: #666;">ข้าพเจ้ายินยอมให้สำนักงานเขตเก็บรวบรวมข้อมูลส่วนบุคคลเพื่อใช้ในการติดต่อกลับตามนโยบาย PDPA</label>
+              </div>
+              <button type="button" class="btn-primary">ส่งข้อมูลเข้าระบบ</button>
             </form>
           </div>
         </section>
-      </main>
+      </=:;by>
 
       <footer class="footer">
         <div class="container-wide footer-inner">
-          <span>สำนักงานเขตราษฎร์บูรณะ กรุงเทพมหานคร</span>
-          <span>Frontend Prototype | HTML5 CSS JavaScript Tailwind CSS | Backend-ready</span>
+          <div style="display: flex; flex-direction: column; gap: 5px;">
+            <span><strong>สำนักงานเขตราษฎร์บูรณะ กรุงเทพมหานคร (Rat Burana District Office, Bangkok)</strong></span>
+            <span style="font-size: 0.85em; opacity: 0.8;">ลิขสิทธิ์ © 2569 สำนักงานเขตราษฎร์บูรณะ สงวนลิขสิทธิ์ตามกฎหมาย</span>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 5px; text-align: right;">
+            <span>Frontend Prototype | HTML5 CSS JavaScript Tailwind CSS | Backend-ready Architecture</span>
+            <span style="font-size: 0.85em; opacity: 0.8;">พัฒนาระบบเพื่อการสนับสนุนรัฐบาลดิจิทัล (Digital Government) Version 1.0.0</span>
+          </div>
         </div>
       </footer>
     </div>
@@ -395,54 +607,104 @@
     <div class="login-modal" id="loginModal" aria-hidden="true">
       <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
         <button class="modal-close" data-close-login aria-label="ปิด">x</button>
-        <p class="eyebrow">Secure Access</p>
-        <h2 id="loginTitle">เข้าสู่ระบบบริการดิจิทัล</h2>
-        <button class="social-login google"><a href=""></a>G เข้าสู่ระบบด้วย Google</button>
-        <button class="social-login line"><a href=""></a>LINE เข้าสู่ระบบด้วย LINE</button>
-        <button class="social-login facebook"><a href=""></a>f เข้าสู่ระบบด้วย Facebook</button>
-        <div class="divider"><span>หรือ</span></div>
-        <input type="email" placeholder="อีเมล" aria-label="อีเมล" />
+        <p class="eyebrow">Secure Access Module</p>
+        <h2 id="loginTitle">เข้าสู่ระบบบริการดิจิทัลภาครัฐ</h2>
+        
+        <button class="social-login google">
+          <a href=""></a>
+          <svg style="width:18px; height:18px; margin-right:8px; display:inline-block;" viewBox="0 0 24 24"><path fill="currentColor" d="M21.35,11.1H12.18V13.83H18.69C18.36,17.64 15.19,19.27 12.19,19.27C8.36,19.27 5,16.25 5,12C5,7.9 8.2,4.73 12.2,4.73C15.29,4.73 17.1,6.7 17.1,6.7L19,4.72C19,4.72 16.56,2 12.1,2C6.42,2 2.03,6.8 2.03,12C2.03,17.05 6.16,22 12.25,22C17.6,22 21.5,18.33 21.5,12.91C21.5,11.76 21.35,11.1 21.35,11.1V11.1Z"/></svg>
+          เข้าสู่ระบบด้วย Google
+        </button>
+        
+        <button class="social-login line">
+          <a href=""></a>
+          <svg style="width:18px; height:18px; margin-right:8px; display:inline-block;" viewBox="0 0 24 24"><path fill="currentColor" d="M22 10.1c0-4.3-4.5-7.8-10-7.8S2 5.8 2 10.1c0 3.8 3.5 7.1 8.2 7.7.4.1 1 .2 1.1.7.1.4-.1 1.3-.2 1.8-.1.3-1 2.9 1.4 1.5 1-.6 5.4-3.2 7.3-5.5 1.4-1.7 2.2-3.9 2.2-6.2zm-12.8 2.5h-3v-5h1.2v3.8h1.8v1.2zm2.9 0h-1.2v-5h1.2v5zm4.8 0h-1.3l-1.9-2.7v2.7h-1.2v-5h1.2l1.9 2.7v-2.7h1.2v5zm-5.7-3.8h-1.8v-1.2h4.8v1.2h-1.8v3.8h-1.2v-3.8z"/></svg>
+          เข้าสู่ระบบด้วย LINE
+        </button>
+        
+        <button class="social-login facebook">
+          <a href=""></a>
+          <svg style="width:18px; height:18px; margin-right:8px; display:inline-block;" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.96 14.22 5.96C15.31 5.96 16.45 6.15 16.45 6.15V8.62H15.19C13.95 8.62 13.56 9.39 13.56 10.18V12.06H16.34L15.89 14.96H13.56V21.96A10 10 0 0 0 22 12.06C22 6.53 17.5 2.04 12 2.04Z"/></svg>
+          เข้าสู่ระบบด้วย Facebook
+        </button>
+
+        <button class="social-login thaidd" style="background-color: #1a4f8f; color: white;">
+          <a href=""></a>
+          เข้าสู่ระบบด้วย ThaiD (แอปพลิเคชันกรมการปกครอง)
+        </button>
+        
+        <div class="divider"><span>หรือเข้าสู่ระบบด้วยบัญชีผู้ใช้เขต</span></div>
+        <input type="email" placeholder="อีเมล หรือ รหัสประจำตัวเจ้าหน้าที่" aria-label="อีเมล" />
         <input type="password" placeholder="รหัสผ่าน" aria-label="รหัสผ่าน" />
+        <div style="display: flex; justify-content: space-between; margin-bottom: 15px; font-size: 0.8em;">
+          <label><input type="checkbox"> จดจำการเข้าสู่ระบบ</label>
+          <a href="#" style="color: #0056b3;">ลืมรหัสผ่าน?</a>
+        </div>
         <button class="btn-primary full">เข้าสู่ระบบ</button>
-        <small>Frontend placeholder สำหรับต่อ OAuth/OIDC, ThaiD, SSO และ session policy</small>
+        <small>Frontend placeholder สำหรับเตรียมต่อ OAuth 2.0, OIDC, ThaiD API, BMA SSO และระบบจัดการ Session Policy สำหรับความปลอดภัยระดับหน่วยงานรัฐ</small>
       </div>
     </div>
-<!-- text เอาไว้การกำชับและเพิ่มข้อความแชท -->
+<!-- Clas ai แชทบอทตอบถาม -->
     <section class="chatbot" id="chatbot" aria-label="AI Chatbot">
       <button class="chat-fab" id="chatFab" aria-label="เปิด AI Chatbot">
-        <span>AI</span>
+        <span>AI Assistant</span>
       </button>
       <div class="chat-window" id="chatWindow" aria-hidden="true">
         <div class="chat-head">
           <div>
-            <strong>Rat Burana AI Service Desk</strong>
+            <strong>RatBurana AI Service Desk</strong>
             <span>ถามข้อมูลบริการ | ติดตามคำร้อง | ส่งต่อเจ้าหน้าที่</span>
           </div>
           <button id="closeChat" aria-label="ปิดแชท">x</button>
         </div>
         <div class="chat-status">
-          <span></span>
-          <b>Online</b>
-          <small>Backend slot: AI Gateway / Knowledge Base / Ticket API</small>
+          <span style="display:inline-block; width:8px; height:8px; background:#4ade80; border-radius:50%; margin-right:5px;"></span>
+          <b>Online - พร้อมให้บริการ</b>
+          <small>Backend slot: AI Gateway / Knowledge Base RAG / Ticket API</small>
         </div>
         <div class="chat-messages" id="chatMessages">
+          <div class="message bot" style="margin-bottom: 10px;">
+            สวัสดีครับ! ผมคือผู้ช่วย AI ของสำนักงานเขตราษฎร์บูรณะ ยินดีต้อนรับเข้าสู่บริการดิจิทัลครับ
+          </div>
           <div class="message bot">
-            สวัสดีครับ ผมช่วยแนะนำบริการสำนักงานเขต จองคิว ติดตามเรื่องร้องเรียน และอธิบายเอกสารที่ต้องเตรียมได้
+            ผมสามารถช่วยคุณได้หลายเรื่อง เช่น:
+            <ul style="margin-top: 5px; margin-left: 15px; list-style-type: disc;">
+              <li>แนะนำบริการสำนักงานเขตและการเตรียมเอกสาร</li>
+              <li>ช่วยจองคิวงานทะเบียนล่วงหน้า</li>
+              <li>ติดตามสถานะเรื่องร้องเรียน Traffy Fondue</li>
+              <li>ให้ข้อมูลการชำระภาษี</li>
+            </ul>
+            พิมพ์คำถามของคุณ หรือเลือกจากเมนูด้านล่างได้เลยครับ
           </div>
         </div>
         <div class="chat-suggestions">
-          <button data-chat-prompt="ขอจองคิวงานทะเบียน">จองคิว</button>
-          <button data-chat-prompt="ติดตามเรื่องร้องเรียน">ติดตามเรื่อง</button>
-          <button data-chat-prompt="แจ้งเรื่องร้องเรียนทุจริต">ร้องเรียนทุจริต</button>
-          <button data-chat-prompt="ระบบนี้ต่อ backend อย่างไร">Backend</button>
+          <button data-chat-prompt="ขอจองคิวงานทะเบียน">จองคิวทำบัตร/ทะเบียน</button>
+          <button data-chat-prompt="ติดตามเรื่องร้องเรียน">ติดตามเรื่องร้องเรียน</button>
+          <button data-chat-prompt="เอกสารย้ายทะเบียนบ้าน">เอกสารย้ายทะเบียนบ้าน</button>
+          <button data-chat-prompt="จ่ายภาษีที่ดิน">ชำระภาษีที่ดิน/ป้าย</button>
+          <button data-chat-prompt="แจ้งเรื่องร้องเรียนทุจริต">แจ้งร้องเรียนการทุจริต</button>
+          <button data-chat-prompt="ขอติดต่อเจ้าหน้าที่โดยตรง">ติดต่อเจ้าหน้าที่ (Live Chat)</button>
+          <button data-chat-prompt="ระบบนี้ต่อ backend อย่างไร">ดูข้อมูลระบบ Backend API</button>
         </div>
         <form class="chat-input" id="chatForm">
-          <input id="chatInput" type="text" placeholder="พิมพ์คำถาม..." autocomplete="off" />
-          <button type="submit">ส่ง</button>
+          <input 
+            id="chatInput" 
+            type="text" 
+            placeholder="พิมพ์คำถามที่ต้องการให้ AI ช่วยเหลือ..." 
+            autocomplete="off" 
+          />
+          <button type="submit" aria-label="ส่งข้อความ">ส่ง</button>
         </form>
       </div>
     </section>
 
     <script src="js/app.js"></script>
+    <script>
+      // Placeholder Script เพื่อรองรับโครงสร้าง ไม่ให้มี Error เวลา Render 
+      // (ส่วนนี้สามารถแยกไปไว้ใน app.js ได้ตามโครงสร้างโปรเจกต์ของคุณ)
+      document.addEventListener('DOMContentLoaded', () => {
+        console.log('Digital Government Portal Initialized.');
+      });
+    </script>
   </body>
 </html>

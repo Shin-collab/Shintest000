@@ -3,7 +3,7 @@ import { sleep } from 'k6';
 
 // ตั้งค่าพฤติกรรมการยิง
 export const options = {
-  vus: 10,             // จำนวน Virtual Users (จำลองคนใช้งานพร้อมกัน 10 คน)
+  vus: 50,             // จำนวน Virtual Users (จำลองคนใช้งานพร้อมกัน 10 คน)
   duration: '30s',     // ทดสอบเป็นเวลา 30 วินาที
 };
 

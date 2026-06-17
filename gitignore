@@ -3,3 +3,6 @@ load-test.js
 spike-test.js
 stress-test.js
 Dockerfile
+transparency.html
+app-handle.js
+service-detail.html
